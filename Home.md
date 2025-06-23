@@ -1,0 +1,26 @@
+# Second EL study
+
+This is a repo designed to guide through the analsysis of Configuration P25. 
+
+There are some key codes and data file to know. 
+
+### Data file path (.txt and binary)
+
+`/srv/beegfs/scratch/users/a/amarinei/Swan_Data/Configuration_P25/Batch_2/NegScan/ThGEM2150/C4500_LSF2450_ThGUp2150_ThGDnGND_PMesh0_TPC1650_p2_0`
+
+### Processed data (root file from WF sum)
+
+`/home/amarinei/Year1_PhD/TPC/Comissioning/TPC_Ana/LeCroyPMT_Ana/Swan_TTrees/Configuration_P25/etcetc`
+
+For the current tests we have a test directory: `/srv/beegfs/scratch/users/a/amarinei/Swan_TTrees/Configuration_P25/Batch_2/NegScan/WFSumInvestigation`
+
+### Analysis path
+
+`/home/amarinei/Year1_PhD/TPC/Comissioning/TPC_Ana/LeCroyPMT_Ana/SharedScripts/BinaryAna/ScriptsConfigP25/ThGEM 2150 /GeneralAna_v8.C`
+
+
+
+
+
+
+
