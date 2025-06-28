@@ -27,7 +27,9 @@ There are some key codes and data file to know.
 
 For the current tests we have a test directory: `/srv/beegfs/scratch/users/a/amarinei/Swan_TTrees/Configuration_P25/Batch_2/NegScan/WFSumInvestigationC4500_LSF2550_ThGUp2150_ThGDnGND_PMesh0_TPC1650_p2_0`
 
+### Data taking log
 
+https://docs.google.com/spreadsheets/d/10en9j8fPv_pPa2r3pkVkPmqnrOk5nnK1XwuN5S1xI3I/edit?gid=0#gid=0
 
 
 
